@@ -2,7 +2,12 @@
 
 ## System components
 - MacOS host
+- Keycloak for IdP
+- Jump Server for PAM
 - Ubuntu VM for running test app
-    - Portainer - Containerized web app
-    - https://docs.portainer.io/
-- 
+    - Portainer - Container management platform
+        - https://docs.portainer.io/
+        - docker pull portainer/portainer:latest
+    - traefik/whoami - minimal web server for network testing
+        - https://hub.docker.com/r/traefik/whoami
+        - docker pull traefik/whoami:latest
