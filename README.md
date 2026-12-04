@@ -4,7 +4,7 @@
 - MacOS host
 - Keycloak for IdP
 - Jump Server for PAM
-- Ubuntu VM for running test app
+- Debian VM for running test apps/services
     - Portainer - Container management platform
         - https://docs.portainer.io/
         - docker pull portainer/portainer:latest
