@@ -3,7 +3,7 @@
 ## System components
 - MacOS host
 - Keycloak for IdP
--  Teleport for PAM?
+- Teleport for PAM?
 
 - Debian VM for running test apps/services
     - Portainer - Container management platform
