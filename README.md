@@ -18,3 +18,4 @@
     - Portainer - Container management platform
         - https://docs.portainer.io/
         - docker pull portainer/portainer:latest
+    - Open Ziti for ZTA
