@@ -3,15 +3,18 @@
 ## System components
 - MacOS host
 - Keycloak for IdP
-- Teleport for PAM?
+
 
 - Debian VM for running test apps/services
-    - Portainer - Container management platform
-        - https://docs.portainer.io/
-        - docker pull portainer/portainer:latest
     - traefik/whoami - minimal web server for network testing
         - https://hub.docker.com/r/traefik/whoami
         - docker pull traefik/whoami:latest
-    - homebox
+    - Homebox
         - https://homebox.software/en/ - home/personal inventory management and tracker
         - docker pull sysadminsmedia/homebox:latest
+    - Paperless-ngx - paperless document manager, tracker, archive
+        - https://hub.docker.com/r/paperlessngx/paperless-ngx
+        - docker pull paperlessngx/paperless-ngx:latest
+    - Portainer - Container management platform
+        - https://docs.portainer.io/
+        - docker pull portainer/portainer:latest
