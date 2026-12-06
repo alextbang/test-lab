@@ -2,9 +2,6 @@
 
 ## System components
 - MacOS host
-- Keycloak for IdP
-
-
 - Debian VM for running test apps/services
     - traefik/whoami - minimal web server for network testing
         - https://hub.docker.com/r/traefik/whoami
@@ -19,3 +16,4 @@
         - https://docs.portainer.io/
         - docker pull portainer/portainer:latest
     - Open Ziti for ZTA
+    - Keycloak for IdP
